@@ -1,0 +1,8 @@
+{
+    "id": 20,
+    "title": "updated product",
+    "price": 1000.0,
+    "description": "changed",
+    "category": "new category",
+    "image": "http://example.com"
+}
