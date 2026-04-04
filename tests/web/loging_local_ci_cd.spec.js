@@ -3,7 +3,7 @@ import {ENV} from '../env';
 
 
 
-test.only('login test', async ({page})=>{
+test('login test', async ({page})=>{
     await page.goto(ENV.BASE_URL);
     await page.getByPlaceholder('email@example.com').fill(ENV.USER_NAME);
     await page.getByPlaceholder('enter your passsword').fill(ENV.PASSWORD);

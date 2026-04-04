@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
-import Client from './client.spec';
-import {getAllProductsSchema, singleProductSchema, authSchema} from './schema.spec';
+import Client from './client';
+import {getAllProductsSchema, singleProductSchema, authSchema} from './schema';
 
 
 test.describe('regression tests', ()=>{
