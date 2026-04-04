@@ -1,7 +1,7 @@
 import {test} from '@playwright/test';
 import { expect } from '@playwright/test';
 
-test.only('test1' , async ({page, context})=>{
+test('test1' , async ({page, context})=>{
  await page.goto("https://sauce-demo.myshopify.com/");
  page.getByText("Grey jacket").click()
  await expect(page).toHaveURL("https://sauce-demo.myshopify.com/collections/frontpage/products/grey-jacket");
